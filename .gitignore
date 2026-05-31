@@ -1,0 +1,3 @@
+hospital_queue
+src/*.o
+data/*.dat
